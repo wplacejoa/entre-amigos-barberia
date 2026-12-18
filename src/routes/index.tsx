@@ -109,7 +109,7 @@ function Index() {
           width={1008}
           height={1792}
           fetchPriority="high"
-          className="absolute inset-0 -z-20 h-full w-full bg-background object-cover text-transparent"
+          className="absolute inset-0 -z-20 h-full w-full bg-background object-cover text-transparent grayscale"
         />
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-background via-background/75 to-background/20" />
 
