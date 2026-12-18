@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Clock, MapPin, MessagesSquare, Phone, Scissors, Sparkles, Timer } from "lucide-react";
 import type { ReactNode, SVGProps } from "react";
 
-import heroAsset from "@/assets/barbearia-hero.jpg.asset.json";
+import heroImage from "@/assets/barbearia-hero.jpg";
 
 const WHATSAPP_URL =
   "https://wa.me/5516996292138?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Entre%20Amigos";
@@ -101,12 +101,14 @@ const outlineButton =
 function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden">
+      <header className="relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-background">
         <img
-          src={heroAsset.url}
+          src={heroImage}
           alt="Cadeira de barbeiro em couro no interior da barbearia"
+          width={1008}
+          height={1792}
           fetchPriority="high"
-          className="absolute inset-0 -z-20 h-full w-full object-cover"
+          className="absolute inset-0 -z-20 h-full w-full bg-background object-cover text-transparent"
         />
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-background via-background/75 to-background/20" />
 
