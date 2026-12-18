@@ -94,8 +94,10 @@ function SectionHeading({ eyebrow, children }: { eyebrow: string; children: Reac
   );
 }
 
-const primaryButton =
-  "inline-flex min-h-14 items-center justify-center gap-3 rounded-lg bg-primary px-6 text-base font-semibold text-primary-foreground shadow-glow transition-colors hover:bg-primary-glow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
+const whatsappButton =
+  "inline-flex min-h-14 items-center justify-center gap-3 rounded-lg bg-whatsapp px-6 text-base font-semibold text-whatsapp-foreground transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
+const instagramButton =
+  "inline-flex min-h-14 items-center justify-center gap-3 rounded-lg bg-instagram px-6 text-base font-semibold text-brand-white transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
 const outlineButton =
   "inline-flex min-h-14 items-center justify-center gap-3 rounded-lg border border-primary/60 px-6 text-base font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring";
 
@@ -130,11 +132,15 @@ function Index() {
             <Scissors className="size-4" aria-hidden="true" />
             Dumont · SP
           </p>
-          <h1 className="font-display text-6xl leading-[0.9] font-bold tracking-tight uppercase sm:text-8xl">
-            Barbearia
-            <span className="block text-primary">Entre Amigos</span>
+          <h1 className="w-fit font-display text-[clamp(2.75rem,13vw,3.75rem)] leading-[0.9] font-bold tracking-tight whitespace-nowrap uppercase sm:text-8xl">
+            <span className="block w-fit bg-brand-white px-3 pt-2 pb-4 text-brand-black sm:px-4 sm:pt-3 sm:pb-6">
+              Barbearia
+            </span>
+            <span className="relative -mt-2 block w-fit -rotate-3 border-y-2 border-brand-white bg-brand-black px-3 py-2 text-brand-white sm:-mt-3 sm:px-4 sm:py-3">
+              Entre Amigos
+            </span>
           </h1>
-          <p className="mt-5 max-w-md text-lg text-muted-foreground sm:text-xl">
+          <p className="mt-7 max-w-md text-lg text-muted-foreground sm:text-xl">
             Corte, barba e boa conversa no Centro de Dumont
           </p>
           <p className="mt-4 flex items-center gap-2 text-sm text-muted-foreground">
@@ -145,7 +151,7 @@ function Index() {
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className={`${primaryButton} mt-8 w-full sm:w-auto`}
+            className={`${whatsappButton} mt-8 w-full sm:w-auto`}
           >
             <WhatsAppIcon className="size-5" />
             Agendar pelo WhatsApp
@@ -250,7 +256,7 @@ function Index() {
                 href={INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={outlineButton}
+                className={instagramButton}
               >
                 <InstagramIcon className="size-5" />
                 Seguir no Instagram
@@ -259,7 +265,7 @@ function Index() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={primaryButton}
+                className={whatsappButton}
               >
                 <WhatsAppIcon className="size-5" />
                 Agendar pelo WhatsApp
