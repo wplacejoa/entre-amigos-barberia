@@ -3,6 +3,7 @@ import { Clock, MapPin, MessagesSquare, Phone, Scissors, Sparkles, Timer } from 
 import type { ReactNode, SVGProps } from "react";
 
 import heroImage from "@/assets/barbearia-hero.jpg";
+import logoImage from "@/assets/logo-entre-amigos.png";
 
 const WHATSAPP_URL =
   "https://wa.me/5516996292138?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Barbearia%20Entre%20Amigos";
@@ -111,6 +112,18 @@ function Index() {
           className="absolute inset-0 -z-20 h-full w-full bg-background object-cover text-transparent"
         />
         <div className="absolute inset-0 -z-10 bg-linear-to-t from-background via-background/75 to-background/20" />
+
+        <div className="absolute inset-x-0 top-0">
+          <div className="mx-auto w-full max-w-5xl px-5 pt-6 sm:px-8 sm:pt-8">
+            <img
+              src={logoImage}
+              alt="Logo da Barbearia Entre Amigos"
+              width={256}
+              height={256}
+              className="size-20 sm:size-24"
+            />
+          </div>
+        </div>
 
         <div className="mx-auto w-full max-w-5xl px-5 pt-24 pb-12 sm:px-8 sm:pb-20">
           <p className="mb-4 flex items-center gap-2 text-xs font-semibold tracking-[0.25em] text-primary uppercase">
@@ -258,9 +271,19 @@ function Index() {
 
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 pt-8 pb-28 sm:px-8 sm:pb-10">
-          <p className="font-display text-lg font-semibold tracking-wide uppercase">
-            Barbearia <span className="text-primary">Entre Amigos</span>
-          </p>
+          <div className="flex min-w-0 items-center gap-3">
+            <img
+              src={logoImage}
+              alt=""
+              width={256}
+              height={256}
+              loading="lazy"
+              className="size-12 shrink-0"
+            />
+            <p className="font-display text-lg font-semibold tracking-wide uppercase">
+              Barbearia <span className="text-primary">Entre Amigos</span>
+            </p>
+          </div>
           <a
             href={INSTAGRAM_URL}
             target="_blank"
